@@ -13,9 +13,9 @@ A simulator built in MATLAB with the help of Claude for the first project of my 
    	- `run\_chaos.m`: opens an animation window showing the simulators sensitivity to initial conditions
 	- `animate\_orbit.m`: to animate a trajectory
 ## Results
-![Figure-8 orbit](images/figure8.png)
-![3-body system](images/3body.png)
-![chaos](images/chaos.png)
+![Figure-8 orbit](nbody_figure8.gif)
+![3-body system](nbody_three_body.gif)
+![chaos](nbody_chaos.gif)
 
 ## Requirements
 MATLAB
